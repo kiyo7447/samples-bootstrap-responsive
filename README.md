@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-web-frontend](https://github.com/kiyo7447/samples-web-frontend/tree/main/bootstrap-responsive) に統合しました。今後の更新は統合先で行います。
+
 # Bootstrap によるレスポンシブ Web デザインのサンプル
 
 Bootstrapの使い方を段階的に試したHTMLのサンプルです。
